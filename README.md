@@ -2,7 +2,7 @@
 
 Interactive Business Intelligence dashboard built with **Streamlit**, **Plotly** and **Pandas**, using the [Kaggle Sample Superstore](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final) dataset (9,994 rows, 2014–2017).
 
-🔗 **Live app:** https://REPLACE-WITH-YOUR-APP-LINK.streamlit.app/
+🔗 **Live app:** https://superstore-bi-dashboard-48hrptehv7d7gkrocwwior.streamlit.app/
 
 ![Dashboard screenshot](screenshot.png)
 
